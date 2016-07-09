@@ -3,7 +3,7 @@
 Getting Started
 ---------------
 
-The first thing you want to do is copy the `drunken-angular` directory and change the name to something else (like, say, `my-awesome-app`), and then you'll need to do a three-step find and replace on the name in all the templates.
+The first thing you want to do is copy the `rumbl` directory and change the name to something else (like, say, `my-awesome-app`), and then you'll need to do a step-step find and replace on the name in all the templates.
 
 1. Search for `rumbl` to capture the configs.
 2. Search for `Rumbl` to capture all the function names.
