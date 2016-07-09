@@ -7,13 +7,10 @@ The first thing you want to do is copy the `drunken-angular` directory and chang
 
 1. Search for `rumbl` to capture the configs.
 2. Search for `Rumbl` to capture all the function names.
-3. Search for `Rumbl` to capture all static text.
 
 OR
-* Search for: `drunken-angular` and replace with: `my-awesome-app`.
 * Search for: `rumbl` and replace with: `my_awesome_app`.
 * Search for: `Rumbl` and replace with: `MyAwesomeApp`.
-* Search for: `Rumbl` and replace with: `My Awesome App`.
 
 
 Inside /lib folder, rename rumbl to my_awesome_app and in the same folder rename rumbl.ex to my_awesome_app.ex.
